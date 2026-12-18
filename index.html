@@ -220,6 +220,13 @@ section{padding:72px 0}
 @media (max-width:920px){.print-grid{grid-template-columns:1fr}.print-req ul{grid-template-columns:1fr}}
 @media (max-width:540px){.print-alert{padding:24px 20px;flex-direction:column}.print-card,.print-req{padding:24px 20px}}
 
+/* requisito: cadastro completo + computador */
+.req-sec{background:#eef6f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.req-sec .print-alert{border-color:var(--teal2)}
+.req-sec .print-alert .ico{background:#e6f4ec}
+.req-sec .print-card{border-color:var(--line)}
+.req-sec .print-card h3 span{color:var(--teal2)}
+
 /* gestao da equipe */
 .team-sec{background:linear-gradient(180deg,#eaf5ef,#fff);border-top:1px solid var(--line)}
 .team-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
@@ -663,7 +670,7 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem}
           <span class="flow-num" aria-hidden="true">3</span>
           <div>
             <h3>Pedido</h3>
-            <p>O cardápio ou a lista de produtos da sua loja fica cadastrado na Anna Food, item a item, com o valor de cada um. Ela monta o pedido a partir dele — sem inventar item nem preço.</p>
+            <p>Para a Anna Food poder fazer os pedidos, <b>todos os itens já precisam estar cadastrados no sistema</b> — cardápio ou lista de produtos completa, item a item, com o valor de cada um. É a partir desse cadastro que pegamos os dados da sua loja e colocamos tudo dentro da Anna, para ela atender com excelência. Ela monta o pedido só a partir do que está cadastrado — sem inventar item nem preço. <a href="#requisitos">Veja o requisito do cadastro — computador, só para imprimir</a>.</p>
             <ul class="flow-items">
               <li><span class="check">✓</span><span>Itens, tamanhos, sabores, <b>quantidade e peso</b>, um por linha, com o valor</span></li>
               <li><span class="check">✓</span><span>Observações do preparo ou da separação: <b>ponto da carne, metade/metade, borda, “sem cebola”, fruta mais madura ou mais verde</b></span></li>
@@ -708,7 +715,7 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem}
       <div class="sec-head" style="margin-top:56px;margin-bottom:0">
         <p class="kicker">Cardápio cadastrado</p>
         <h2 style="font-size:clamp(1.5rem,3vw,2rem)">Exemplo: cardápio completo de uma loja fictícia, item a item.</h2>
-        <p>É assim que o cardápio da sua loja entra na Anna Food: cada item cadastrado com o seu valor, um por linha — incluindo as bebidas. Para laticínios, hortifrútis e mini-mercados, entra a lista de produtos do mesmo jeito. Na implantação, entram os itens e preços reais do seu negócio.</p>
+        <p>É assim que o cardápio da sua loja entra na Anna Food: cada item cadastrado com o seu valor, um por linha — incluindo as bebidas. Para laticínios, hortifrútis e mini-mercados, entra a lista de produtos do mesmo jeito. <b>Todos os produtos precisam já estar cadastrados no sistema</b> (ou na lista completa que você nos enviar): assim conseguimos pegar todos os dados do seu negócio e jogar dentro da Anna, para ela fazer um serviço de excelência — preço certo, item certo, pedido certo. Na implantação, entram os itens e preços reais do seu negócio.</p>
       </div>
 
       <div class="menu-grid">
@@ -861,11 +868,67 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem}
           <li><span class="check">✓</span><span><b>Impressora de cupom própria</b> (térmica, de 58&nbsp;mm ou 80&nbsp;mm), instalada, testada e com <b>bobina de papel</b></span></li>
           <li><span class="check">✓</span><span><b>Computador, notebook ou equipamento da loja</b> ligado durante todo o horário de atendimento, conectado à impressora (USB, rede ou Bluetooth) e com os <b>drivers instalados</b></span></li>
           <li><span class="check">✓</span><span><b>Sistema próprio da loja</b> — de pedidos, PDV, gestão ou impressão — <b>ativo e compatível</b> para receber o pedido fechado e mandar imprimir</span></li>
-          <li><span class="check">✓</span><span><b>Internet estável</b> no local e energia para manter computador, sistema e impressora ligados</span></li>
+          <li><span class="check">✓</span><span><b>Internet e conectividade</b> no local, com <b>conexão com o celular</b> do WhatsApp da loja, e energia para manter computador, sistema e impressora ligados</span></li>
           <li><span class="check">✓</span><span><b>Compatibilidade confirmada antes da implantação:</b> informe qual é o seu sistema e o modelo da impressora para verificarmos se a impressão é possível no seu caso</span></li>
           <li><span class="check">✓</span><span><b>Alguém da equipe responsável</b> por conferir a impressão, repor o papel e acionar o suporte do seu sistema/aparelho se algo parar</span></li>
         </ul>
         <p class="print-note"><b>Não tem o aparelho ou o sistema?</b> Sem problema: a Anna atende e fecha o pedido do mesmo jeito — só não haverá impressão automática. E se um dia a loja adquirir o equipamento e um sistema compatível, a impressão pode ser avaliada e configurada a partir daí.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REQUISITOS: CADASTRO COMPLETO + COMPUTADOR -->
+  <section class="req-sec" id="requisitos" aria-labelledby="requisitos-titulo">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Requisitos para começar</p>
+        <h2 id="requisitos-titulo">Para a Anna fazer os pedidos, tudo já precisa estar cadastrado. Computador, só para imprimir.</h2>
+        <p>Um requisito para os pedidos — e um esclarecimento importante sobre o computador:</p>
+      </div>
+
+      <div class="print-alert">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0b7a6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.2 1.2L7 4.9M3.5 12l1.2 1.2L7 10.9M3.5 18l1.2 1.2L7 16.9"/></svg></span>
+        <div>
+          <h3>1 · Todos os produtos já cadastrados no sistema</h3>
+          <p>Para poder fazer os pedidos, <b>todos os itens já têm que estar cadastrados no sistema</b> da sua loja — ou na lista completa e atualizada que você nos enviar. Assim, a gente consegue <b>pegar todos os dados do seu negócio e jogar dentro da Anna</b>, para ela fazer um <b>serviço de excelência</b>: apresentar o que você vende, com o preço certo, e fechar o pedido sem erro.</p>
+          <p><b>Item que não está cadastrado, a Anna não inventa:</b> ela não chuta preço nem promete o que não conhece — chama a sua equipe para conferir. Por isso, quanto mais completo e atualizado o cadastro, melhor ela atende.</p>
+        </div>
+      </div>
+
+      <div class="print-grid">
+        <article class="print-card">
+          <h3>O que precisa estar cadastrado <span>· pedidos</span></h3>
+          <ul>
+            <li><span class="mark yes">✓</span><span><b>Todos os produtos e itens</b> do cardápio ou da loja — delivery, farmácia, laticínios, hortifrútis e mini-mercados</span></li>
+            <li><span class="mark yes">✓</span><span><b>Preço de cada item</b>, tamanhos, sabores, variações, adicionais e combos</span></li>
+            <li><span class="mark yes">✓</span><span><b>Unidade e peso</b> quando for o caso (kg, litro, peça, bandeja) e o que está <b>disponível ou em falta</b></span></li>
+            <li><span class="mark yes">✓</span><span><b>Promoções, taxa e área de entrega, pedido mínimo</b> (se houver), horários e formas de pagamento aceitas</span></li>
+            <li><span class="mark yes">✓</span><span>Na clínica: <b>especialidades, profissionais, consultas e exames com valores</b>, preparo, convênios e horários de agenda</span></li>
+          </ul>
+        </article>
+        <article class="print-card">
+          <h3>Como funciona <span>· e como manter</span></h3>
+          <ul>
+            <li><span class="mark yes">✓</span><span>Você nos passa o <b>cadastro completo do sistema</b> (exportação, planilha ou lista organizada) na implantação</span></li>
+            <li><span class="mark yes">✓</span><span>Nós <b>colocamos todos esses dados dentro da Anna</b> e conferimos item a item com você antes de ela atender</span></li>
+            <li><span class="mark yes">✓</span><span>Mudou o preço, entrou produto novo ou acabou um item? <b>Atualize o cadastro e nos avise</b>, para a Anna continuar vendendo certo</span></li>
+            <li><span class="mark yes">✓</span><span>Cadastro desatualizado gera pedido errado — <b>manter os dados em dia é responsabilidade da loja</b></span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="print-req">
+        <h3>2 · Computador não é requisito — só para a impressão</h3>
+        <p><b>Computador não é requisito para usar a Anna:</b> ela atende e fecha os pedidos no WhatsApp, pelo celular da loja, sem precisar de computador. O computador só entra <b>se a loja quiser que o pedido saia impresso direto no cupom</b>. Nesse caso, para a impressão sair, a loja precisa ter, por conta própria:</p>
+        <ul>
+          <li><span class="check">✓</span><span><b>Computador</b> (ou notebook) da loja, ligado durante o atendimento e conectado à impressora</span></li>
+          <li><span class="check">✓</span><span><b>Sistema próprio</b> de pedidos/PDV/impressão, ativo e compatível para receber o pedido e mandar imprimir</span></li>
+          <li><span class="check">✓</span><span><b>Impressora de cupom</b> (térmica de 58&nbsp;mm ou 80&nbsp;mm), instalada, testada e com bobina de papel</span></li>
+          <li><span class="check">✓</span><span><b>Internet e conectividade</b> no local, com <b>conexão com o celular</b> do WhatsApp da loja, para o pedido chegar do celular ao computador/sistema e sair na impressora</span></li>
+          <li><span class="check">✓</span><span><b>Não fornecemos</b> computador, sistema, impressora nem internet — disponibilizamos <b>somente o chatbot</b>. <a href="#impressao" style="color:#fde68a">Veja a ressalva completa da impressão</a></span></li>
+          <li><span class="check">✓</span><span><b>Sem computador, sem problema:</b> a Anna atende e fecha o pedido normalmente no celular — só não haverá impressão automática no cupom</span></li>
+        </ul>
+        <p class="print-note"><b>Resumindo:</b> produtos todos cadastrados no sistema = a Anna com todos os seus dados dentro dela, atendendo e fechando pedidos com excelência pelo celular. Computador, sistema, impressora e internet com conectividade ao celular são necessários <b>somente para a impressão</b> do pedido.</p>
       </div>
     </div>
   </section>
@@ -1034,7 +1097,7 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem}
         <article class="step">
           <div class="num">02</div>
           <h3>Personalização completa</h3>
-          <p>Configuramos nome, especialidades, produtos ou cardápio, preços, horários, convênios, área e taxa de entrega e o tom de voz da sua empresa.</p>
+          <p>Você nos passa <b>todos os produtos já cadastrados no sistema</b> (ou a lista completa) e nós jogamos esses dados dentro da Anna: nome, especialidades, produtos ou cardápio, preços, horários, convênios, área e taxa de entrega e o tom de voz da sua empresa. <b>Computador não é requisito</b> — ele só é necessário se a loja quiser imprimir o pedido no cupom. <a href="#requisitos">Veja os requisitos</a>.</p>
         </article>
         <article class="step">
           <div class="num">03</div>
@@ -1167,6 +1230,7 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem}
           <li><span class="check">✓</span><span>Ajustes de respostas e regras durante o plano</span></li>
           <li><span class="check">✓</span><span>Mesmos benefícios nos planos de 3 meses, 6 meses e de 1 ano</span></li>
           <li><span class="check">✓</span><span><b>Ressalva da impressão:</b> disponibilizamos <b>somente o chatbot</b> — <b>não fornecemos o aparelho (impressora/computador) nem o sistema</b> de pedidos/PDV/impressão. Imprimir o pedido direto no cupom exige que a loja já tenha equipamento e sistema compatíveis — <a href="#impressao">veja os requisitos necessários</a></span></li>
+          <li><span class="check">✓</span><span><b>Requisito para os pedidos:</b> <b>todos os produtos já cadastrados no sistema</b> (ou lista completa e atualizada), para pegarmos os dados e colocarmos dentro da Anna. <b>Computador não é requisito</b> — só é necessário para a impressão, junto com sistema, impressora e internet com conectividade ao celular. <a href="#requisitos">Veja os requisitos</a></span></li>
         </ul>
       </div>
 
@@ -1225,7 +1289,15 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:.9rem}
         </div>
         <div class="faq">
           <button type="button" aria-expanded="false">Vocês fornecem a impressora e o sistema para imprimir o pedido?<span class="chev">▾</span></button>
-          <div class="answer"><p>Não. <b>Disponibilizamos somente o chatbot</b> — a Anna. <b>Não fornecemos o aparelho</b> (impressora, computador ou qualquer equipamento) <b>nem o sistema</b> de pedidos, PDV, gestão ou impressão da loja. Para o pedido imprimir direto no cupom da sua máquina, a loja precisa já ter, por conta própria: <b>impressora de cupom</b> (térmica de 58&nbsp;mm ou 80&nbsp;mm) com bobina de papel; <b>computador ou equipamento ligado</b> durante o atendimento, conectado à impressora e com drivers instalados; <b>sistema próprio ativo e compatível</b> para receber o pedido e mandar imprimir; e <b>internet estável</b> no local. A compatibilidade do seu sistema e da sua impressora é confirmada antes da implantação — informe os modelos ao pedir a demonstração. Sem aparelho ou sem sistema, a Anna atende e fecha o pedido normalmente no WhatsApp, mas sem impressão automática: a equipe confere o pedido na conversa/painel e imprime ou anota manualmente. <a href="#impressao">Veja a ressalva completa e os requisitos</a>.</p></div>
+          <div class="answer"><p>Não. <b>Disponibilizamos somente o chatbot</b> — a Anna. <b>Não fornecemos o aparelho</b> (impressora, computador ou qualquer equipamento) <b>nem o sistema</b> de pedidos, PDV, gestão ou impressão da loja. Para o pedido imprimir direto no cupom da sua máquina, a loja precisa já ter, por conta própria: <b>impressora de cupom</b> (térmica de 58&nbsp;mm ou 80&nbsp;mm) com bobina de papel; <b>computador ou equipamento ligado</b> durante o atendimento, conectado à impressora e com drivers instalados; <b>sistema próprio ativo e compatível</b> para receber o pedido e mandar imprimir; e <b>internet e conectividade</b> no local, com <b>conexão com o celular</b> do WhatsApp da loja. A compatibilidade do seu sistema e da sua impressora é confirmada antes da implantação — informe os modelos ao pedir a demonstração. Sem aparelho ou sem sistema, a Anna atende e fecha o pedido normalmente no WhatsApp, mas sem impressão automática: a equipe confere o pedido na conversa/painel e imprime ou anota manualmente. <a href="#impressao">Veja a ressalva completa e os requisitos</a>.</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">Os produtos precisam já estar cadastrados no sistema?<span class="chev">▾</span></button>
+          <div class="answer"><p>Sim. Para a Anna poder fazer os pedidos, <b>todos os produtos já têm que estar cadastrados no sistema</b> da loja — ou numa lista completa e atualizada que você nos enviar, com preço, tamanhos/variações, adicionais, combos e disponibilidade. Assim conseguimos <b>pegar todos os dados do seu negócio e jogar dentro da Anna</b>, para ela fazer um serviço de excelência. Item que não está cadastrado ela não inventa: chama a sua equipe. E quando preço ou produto mudar, é só atualizar o cadastro e nos avisar. <a href="#requisitos">Veja os requisitos</a>.</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">Preciso de um computador na loja?<span class="chev">▾</span></button>
+          <div class="answer"><p>Não. <b>Computador não é requisito para usar a Anna</b> — ela atende e fecha os pedidos no WhatsApp, pelo celular da loja. O computador só é necessário <b>para a impressão</b>: se a loja quiser o pedido saindo impresso direto no cupom, aí sim precisa ter, por conta própria, <b>computador, sistema próprio, impressora de cupom e internet com conectividade para conexão com o celular</b>. Sem computador, a Anna funciona normalmente — só não há impressão automática. <a href="#requisitos">Veja os requisitos</a> e <a href="#impressao">a ressalva da impressão</a>.</p></div>
         </div>
         <div class="faq">
           <button type="button" aria-expanded="false">Posso pagar parcelado no cartão ou no Pix com desconto?<span class="chev">▾</span></button>
