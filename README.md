@@ -1,78 +1,68 @@
-# Anna — IA de atendimento personalizado 💙
+# Anna, sua Assistente de IA Personalizada
 
-> **Nenhum cliente sem resposta. Nem no balcão cheio, nem fora do horário.**
+> **Clínica, farmácia ou loja de delivery atendendo no WhatsApp sem deixar ninguém esperando.**
 
-A **Anna** é uma IA de atendimento personalizado no WhatsApp, feita para atender **tanto farmácia quanto clínica** — a mesma base de atendimento humanizado, configurada para a realidade de cada negócio:
+A **Anna** é uma assistente de IA personalizada para atendimento no WhatsApp. Ela conversa de forma humanizada, entende texto, áudio e foto, organiza as informações e deixa tudo pronto para a equipe — sem substituir o atendente principal, o farmacêutico, a recepção ou a cozinha.
 
-| 🏥 Clínica | 💊 Farmácia |
-|---|---|
-| Agenda consultas e exames | Recebe pedidos de medicamentos e produtos |
-| Lembretes, remarcação e cancelamento | Valores item a item, com total e genérico aprovado |
-| Preparo de exame explicado com clareza | Cupom do pedido impresso para a equipe separar |
-| Convênio registrado, sem promessa de cobertura | Entrega ou retirada, pagamento registrado sem cobrar no WhatsApp |
+**Página de apresentação:** https://muse.ai/s/pagina-anna-xbxx7cqlx0xon3x0/DmxXbsIYTtWR3kZnEyQ4G5EdRzQZHqX-IQzGVVXM0kM
 
-Ela atende no número da própria empresa, com nome e identidade personalizáveis, conversa de forma simples e humanizada e deixa tudo pronto para a equipe — sem substituir o atendente principal, o farmacêutico ou a recepção.
+## Para quem é
 
-Este repositório é a **vitrine pública** do produto: demonstração e funcionalidades de alto nível. As regras internas de atendimento são configuradas sob medida para cada cliente.
+### Clínica
+- Agenda consultas e exames
+- Lembretes, remarcação e cancelamento
+- Valores e preparo de exame explicados com clareza
+- Convênio registrado, sem promessa de cobertura
+- Resultado de exame sem interpretação: aviso e canal oficial da clínica
+- Emergência: orientação para ligar 192
 
----
+### Farmácia
+- Recebe pedidos por texto, áudio ou foto
+- Coleta nome, endereço com referência ou retirada
+- Itens um por linha, com valores e total
+- Genérico ou equivalente somente com aprovação do cliente
+- Pagamento e troco registrados para a equipe
+- Não indica medicamento nem dosagem
 
-## O problema
+### Anna Food — loja de delivery
+- Apresentação e coleta das informações do cliente
+- Cardápio cadastrado com itens e valores: hambúrgueres, pizzas, pastéis, porções, combos, bebidas e sobremesas
+- Pedido relacionado item a item, com adicionais, observações, subtotal, taxa de entrega e total
+- Forma de pagamento, troco, entrega ou retirada
+- Resumo pronto para a cozinha e para a equipe
 
-Farmácia tem em cada esquina — e clínica também disputa cada paciente. Quem demora a responder no WhatsApp perde a venda ou o agendamento para o concorrente do lado.
+## Planos
 
-**Antes:** o cliente chama, espera, cobra de novo... quase 1 hora depois desiste. Pedido perdido.
+Valores iguais para clínica, farmácia e Anna Food.
 
-**Depois, com a Anna:** resposta na hora, pedido ou agendamento fechado em poucos minutos, com resumo certinho para a equipe.
+- **Implementação:** R$ 297,00
+- **Mensalidade:** R$ 197,00/mês
 
----
+| Plano | Conta | Total |
+|---|---|---:|
+| 3 meses, sem desconto | R$ 297,00 + R$ 197,00 x 2 | **R$ 691,00** |
+| 6 meses, com desconto | R$ 1.282,00 - R$ 85,00 de desconto | **R$ 1.197,00** |
+| 1 ano, com desconto | R$ 2.464,00 - R$ 467,00 de desconto | **R$ 1.997,00** |
 
-## Anna para farmácia
+Pagamento parcelado no cartão de crédito ou **Pix à vista com 5% de desconto**:
 
-- Recebe o pedido por **texto, áudio ou foto** do produto/receita
-- Pergunta o nome e o endereço com ponto de referência — ou retirada na loja
-- Mostra os itens **um por linha, com valores e total**
-- Oferece o **genérico ou equivalente** do mesmo princípio ativo, só com aprovação do cliente
-- Registra a forma de pagamento (Pix, cartão ou dinheiro com troco) **sem cobrar pelo WhatsApp**
-- Fora do horário, registra o pedido para a equipe confirmar depois
-- Gera **cupom do pedido separado e numerado, com som de alerta**, em impressora térmica ou comum A4
-- Se o cliente pedir uma pessoa ou tiver um problema, passa para o próximo atendente **no mesmo número**, com o resumo da conversa
-- Cada loja atende no seu próprio número, com sua tabela, seu frete e sua equipe — ideal também para redes
+- 3 meses no Pix: **R$ 656,45**
+- 6 meses no Pix: **R$ 1.137,15**
+- 1 ano no Pix: **R$ 1.897,15**
 
-### Cuidado e integridade
+Garantia de devolução em 7 dias corridos, conforme o art. 49 do Código de Defesa do Consumidor.
 
-- Não indica remédio nem dosagem para sintoma
-- Receita só é tratada nos casos exigidos, com validação do farmacêutico
-- Antibiótico é registrado sem promessa de venda; a farmácia confirma antes da entrega
-- Não inventa preço nem estoque: o que não está na tabela, a farmácia confirma
-- Dados mínimos do cliente, respeitando a LGPD
+## Como funciona
 
----
+1. Demonstração da Anna para o seu tipo de negócio
+2. Configuração sob medida: nome, identidade, tabela/cardápio, horários, equipe e regras
+3. Teste acompanhado e ajustes
+4. Atendimento no WhatsApp da empresa, com transferência para a equipe quando necessário
 
-## Anna para clínica
-
-- Acolhe o paciente e entende **áudio e foto do pedido de exame**
-- Agenda consultas e exames com **lembretes automáticos** e remarcação/cancelamento pelo WhatsApp
-- Informa valores e cuidados de preparo de forma clara, um item por linha
-- Registra o convênio sem prometer cobertura — quem confirma é a clínica
-- Resultado de exame nunca é interpretado pela Anna: só aviso de pronto para retirar ou envio oficial da clínica
-- Em emergência, orienta ligar **192**
-- Atendimento humano no mesmo número, com supervisor vendo todas as conversas
-
----
-
-## Como funciona a implantação
-
-1. **Demonstração gratuita** — você vê a Anna funcionando antes de decidir
-2. **Configuração sob medida** — nome, tabela, horários, equipe e regras da sua empresa
-3. **Teste acompanhado** — ajustes finos com conversas reais
-4. **No ar** — atendimento rápido todos os dias, inclusive fora do horário
-
----
+Este repositório é a vitrine pública do produto. As regras internas são configuradas sob medida para cada cliente.
 
 ## Contato
 
-**Daniel Sales Pereira** — Nova Iguaçu/RJ
-WhatsApp: (21) 99457-0664
+WhatsApp: **(21) 99457-0664**
 
-*Não deixe o próximo cliente esperando. Peça uma demonstração gratuita.*
+*Peça uma demonstração e veja a Anna atendendo.*
